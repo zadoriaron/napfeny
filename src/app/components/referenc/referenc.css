@@ -1,0 +1,39 @@
+/* Container grid */
+.referenciak-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    padding: 40px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* Card */
+.referencia-card {
+    background: rgba(255,255,255,0.85); /* üveg hatás */
+    backdrop-filter: blur(8px);
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+    padding: 20px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.referencia-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 30px 70px rgba(0,0,0,0.3);
+}
+
+/* Cégnév */
+.referencia-card h3 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #fac011;
+    margin-bottom: 8px;
+}
+
+/* Beépített termék */
+.referencia-card p {
+    font-size: 14px;
+    color: #1e293b;
+    line-height: 1.5;
+}

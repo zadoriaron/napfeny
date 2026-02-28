@@ -1,0 +1,115 @@
+/* Kapcsolat szekció */
+.kapcsolat-section {
+  padding: 60px 20px;
+  color: #ffcc33;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Kapcsolat header */
+.kapcsolat-header {
+    text-align: center;
+    margin-bottom: 40px;
+    position: relative;
+    z-index: 2;
+    color: #ffcc33;
+
+    /* Sötét overlay a háttér fölött */
+    background-color: rgba(30, 41, 59, 0.8); /* sötét + átlátszó */
+    padding: 20px 30px;
+    border-radius: 15px;
+}
+
+/* Betűméret és stílus */
+.kapcsolat-header h1 {
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.kapcsolat-header p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+    color: #fcd34d;
+}
+
+/* Tartalom – két oszlop */
+.kapcsolat-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-top: 40px;
+  justify-content: center;
+}
+
+/* Űrlap */
+.kapcsolat-form {
+  flex: 1 1 300px;
+  max-width: 450px;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(8px);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+  display: flex;
+  flex-direction: column;
+}
+
+.kapcsolat-form input,
+.kapcsolat-form textarea {
+  margin-bottom: 15px;
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.kapcsolat-form button {
+  background-color: #ffcc33;
+  color: #1e293b;
+  font-weight: 700;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.3s;
+}
+
+.kapcsolat-form button:hover {
+  background-color: #fbb347;
+  transform: scale(1.05);
+}
+
+/* Map container */
+.map-container {
+  flex: 1 1 450px;
+  position: relative;
+  min-height: 400px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+}
+
+/* Floating info panel */
+.map-info {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(10px);
+  padding: 20px;
+  border-radius: 20px;
+  color: #ffcc33;
+  max-width: 300px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+}
+
+.map-info h2 {
+  margin-bottom: 10px;
+}
+
+.map-info a {
+  color: #fcd34d;
+  text-decoration: none;
+}

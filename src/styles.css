@@ -1,1 +1,15 @@
 /* You can add global styles to this file, and also import other style files */
+body {
+    margin: 0;
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+
+    background: repeating-linear-gradient(
+        135deg,
+        #ffb347 0px,
+        #ffb347 40px,
+        #ffcc33 40px,
+        #ffcc33 80px
+    );
+
+    background-attachment: fixed;
+}

@@ -1,0 +1,55 @@
+/* Container */
+.rolunk-container {
+    background: rgba(255,255,255,0.9); /* üveg hatás */
+    backdrop-filter: blur(12px);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.25);
+    color: #1e293b;
+    line-height: 1.7;
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+/* Fő cím */
+.rolunk-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #ffcc33;
+    text-align: center;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+/* Kiemelt rész */
+.rolunk-highlight {
+    font-size: 20px;
+    font-weight: 700;
+    color: #ffb347;
+    margin: 25px 0 15px 0;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+}
+
+/* Általános szöveg */
+.rolunk-text {
+    font-size: 16px;
+    margin-bottom: 20px;
+    color: #1e293b;
+}
+
+/* Intro */
+.rolunk-intro {
+    font-size: 18px;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+body{
+    background-image: url("/pictures/BT_20200729_Szentendre_081-edited.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
